@@ -27,7 +27,9 @@
 
 #
 * Beyond that we implemented the two clases testing all the methods implemented above using unittest :
+
 **Test_DiGraph** - tests all the methods associated with graph construction.
+
  **Test_Algo** -   tests all the methods belonging to the realization of algorithms on a graph
 
 
