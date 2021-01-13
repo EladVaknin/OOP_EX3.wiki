@@ -1,4 +1,4 @@
-Welcome to the OOP_EX3 wiki!
+# Welcome to the OOP_EX3 wiki!
 
 Welcome to the fourth assignment in the OOP course and the first exercise in Python! In this task we built a weighted and directed graph and implemented a number of algorithms.
 
